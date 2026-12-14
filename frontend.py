@@ -2,6 +2,10 @@ import streamlit as st
 
 message_history=[]
 
+for message in message_history:
+    with st.chat_message(message['role']):
+        st.text(message['content'])
+
 user_input=st.chat_input("Message Daal")
 
 if user_input:
