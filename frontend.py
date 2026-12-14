@@ -4,7 +4,7 @@ from langchain_core.messages import SystemMessage,HumanMessage,AIMessage
 
 CONFIG = {'configurable': {'thread_id': 'thread-1'}}
 
-st.title("Personal Chatbot")
+st.title(":blue[Personal chatbot] 🤖 ")
 
 if 'message_history' not in st.session_state:
     st.session_state['message_history']=[]
