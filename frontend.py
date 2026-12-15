@@ -1,10 +1,15 @@
 import streamlit as st
 from backend import chatbot
 from langchain_core.messages import SystemMessage,HumanMessage,AIMessage
+import uuid
 
 CONFIG = {'configurable': {'thread_id': 'thread-1'}}
 
 st.title(":blue[Personal chatbot] 🤖 ")
+
+def generate_id():
+    thread_id=uuid.uuid4()
+    return thread_id
 
 if 'message_history' not in st.session_state:
     st.session_state['message_history']=[]
