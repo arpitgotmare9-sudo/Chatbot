@@ -9,6 +9,12 @@ st.title(":blue[Personal chatbot] 🤖 ")
 if 'message_history' not in st.session_state:
     st.session_state['message_history']=[]
 
+st.sidebar.title(':yellow[Chat History] 📜')
+
+st.sidebar.button("New Chat")
+
+st.sidebar.header(':red[My Conversation] 💬')
+
 for message in st.session_state['message_history']:
     with st.chat_message(message['role']):
         st.text(message['content'])
