@@ -13,7 +13,7 @@ for message in st.session_state['message_history']:
     with st.chat_message(message['role']):
         st.text(message['content'])
 
-user_input=st.chat_input("Message Daal")
+user_input=st.chat_input("Type your message...")
 
 if user_input:
     st.session_state['message_history'].append({'role':'user','content':user_input})
